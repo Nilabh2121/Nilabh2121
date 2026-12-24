@@ -1,62 +1,128 @@
-<img src="1668777250094.jpeg">
-<h1 align="center">Hi <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px"> I'm Nilabh Kumar</h1>
-<h3 align="center" color="orange">A passionate Full stack Web developer and Programmer from India</h3>
-<br>
-<img align="right" alt="Coding" width="400" height="300" src="kroppa-digital.gif">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nilabh2121&label=Profile%20views&color=FF0000&style=flat" alt="nilabh2121" /> </p>
+<img src="banner.svg" alt="Nilabh Mishra" width="100%">
 
+<h1>Hi 👋, I'm Nilabh Kumar</h1>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=508BFF&center=true&vCenter=true&width=640&height=46&lines=Software+Engineer%3BFull+Stack+Web+Developer%3BBuilding+NextGen+Utils%3BReact%2C+JavaScript+and+DSA" alt="Software Engineer, Full Stack Web Developer, building NextGen Utils">
 
-- 🔭 I’m currently working on **nilabh-portfolio**
+<br><br>
 
-- 🌱 I’m currently learning **Django , ReactNative etc**
-
-- 💬 Ask me about **React,Javascript and DSA**
-
-- 📫 How to reach me **nilabhkumar2121@gmail.com**
+<a href="https://nilabh-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-23BCE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" height="32"></a>
+<a href="https://www.linkedin.com/in/nilabh-mishra-4b256b200"><img src="https://img.shields.io/badge/LinkedIn-508BFF?style=for-the-badge" alt="LinkedIn" height="32"></a>
+<a href="https://instagram.com/nilabhmishra_21"><img src="https://img.shields.io/badge/Instagram-A078FF?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="32"></a>
+<a href="https://x.com/AryanNilabh"><img src="https://img.shields.io/badge/X-05070D?style=for-the-badge&logo=x&logoColor=white" alt="X" height="32"></a>
+<a href="mailto:nilabhkumar2121@gmail.com"><img src="https://img.shields.io/badge/Email-F7AC27?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" height="32"></a>
 
 <br>
-<br>
-<br>
-<br>
-<hr>
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="https://linkedin.com/in/nilabh-mishra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nilabh-mishra" height="30" width="40" /></a>
-<a href="https://instagram.com/nilabhmishra_21" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nilabhmishra_21" height="30" width="40" /></a>
-</p>
-<br>
-<br>
-<hr>
+<img src="https://komarev.com/ghpvc/?username=nilabh2121&label=Profile%20views&color=508bff&style=flat-square" alt="Profile views">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40" color="red"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer">
-  <br>
-  
-  
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-<br>
-<hr>
+</div>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=nilabh2121&show_icons=true&locale=en&layout=compact&theme=highcontrast" alt="nilabh2121" /></p>
-<br>
-<hr>
+<img src="divider.svg" alt="" width="100%">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nilabh2121&show_icons=true&locale=en&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="nilabh2121" /></p>
-<br>
-<hr>
+<h2 align="center">🧑‍💻 About me</h2>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nilabh2121&theme=chartreuse-dark" alt="nilabh2121" /></p>
-<br>
-<hr>
+<p align="center"><img src="about.svg" alt="Software engineer from Deoghar, Jharkhand, India. Building NextGen Utils. Learning Django and React Native. Ask me about React, JavaScript and DSA." width="92%"></p>
 
-<p align="left" width="90%"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nilabh2121&theme=dracula" alt="nilabh2121" /></a> </p>
-<br>
+<img src="divider.svg" alt="" width="100%">
+
+<h2 align="center">🚀 What I'm building</h2>
+
+<table align="center">
+<tr>
+<td align="center" width="900">
+<h3>⚡ NextGen Utils</h3>
+<p>Everyday tools for documents, images, media, money, time and careers, in one place.<br>Whenever possible, your files and details stay on your own device.</p>
+<p><img src="https://img.shields.io/badge/Next.js-05070d?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-05070d?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-05070d?style=flat-square&logo=typescript&logoColor=508BFF" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind%20CSS-05070d?style=flat-square&logo=tailwindcss&logoColor=23BCE7" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Express-05070d?style=flat-square&logo=express&logoColor=white" alt="Express"></p>
+<p><a href="https://nextgen-utils.vercel.app"><img src="https://img.shields.io/badge/Visit%20NextGen%20Utils-508BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit NextGen Utils" height="32"></a></p>
+</td>
+</tr>
+</table>
+
+<h2 align="center">📌 More projects</h2>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+<h3>🛍️ Urban Elegance</h3>
+<p>An online store with its own REST API and payments.</p>
+<p><img src="https://img.shields.io/badge/React-05070d?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Express-05070d?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/MongoDB-05070d?style=flat-square&logo=mongodb&logoColor=27C486" alt="MongoDB"></p>
+<p><a href="https://urban-elegance-frontend.vercel.app"><b>Live site</b></a> · <a href="https://github.com/Nilabh2121/Urban_Elegance"><b>Code</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🎨 My Portfolio</h3>
+<p>My personal website, with smooth animations.</p>
+<p><img src="https://img.shields.io/badge/React-05070d?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Framer%20Motion-05070d?style=flat-square&logo=framer&logoColor=A078FF" alt="Framer Motion"></p>
+<p><a href="https://nilabh-portfolio.vercel.app"><b>Live site</b></a> · <a href="https://github.com/Nilabh2121/Nilabh-portfolio"><b>Code</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💬 Stack Overflow Clone</h3>
+<p>A question and answer forum with user accounts.</p>
+<p><img src="https://img.shields.io/badge/React-05070d?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Redux-05070d?style=flat-square&logo=redux&logoColor=A078FF" alt="Redux"> <img src="https://img.shields.io/badge/Express-05070d?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/MongoDB-05070d?style=flat-square&logo=mongodb&logoColor=27C486" alt="MongoDB"></p>
+<p><a href="https://github.com/Nilabh2121/Stack-overflow-clone"><b>Code</b></a> · <a href="https://github.com/Nilabh2121/Backend-stackoverflow-clone"><b>Backend</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>📝 Google Docs Clone</h3>
+<p>A document editor with a full formatting toolbar.</p>
+<p><img src="https://img.shields.io/badge/React-05070d?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/MUI-05070d?style=flat-square&logo=mui&logoColor=508BFF" alt="MUI"> <img src="https://img.shields.io/badge/Quill-05070d?style=flat-square&logo=quill&logoColor=F7AC27" alt="Quill"></p>
+<p><a href="https://googledocs-nilabh.netlify.app/"><b>Live site</b></a> · <a href="https://github.com/Nilabh2121/Google_docsClone_Nilabh"><b>Code</b></a></p>
+</td>
+</tr>
+</table>
+
+<img src="divider.svg" alt="" width="100%">
+
+<h2 align="center">🛠️ Languages and tools</h2>
+
+<table align="center">
+<tr>
+<td align="center" width="150"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,vue" alt="Frontend: js, ts, react, nextjs, redux, vue" height="44"></td>
+</tr>
+<tr>
+<td align="center" width="150"><b>Styling</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap" alt="Styling: html, css, tailwind, bootstrap" height="44"></td>
+</tr>
+<tr>
+<td align="center" width="150"><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,python,django,java" alt="Backend: nodejs, express, python, django, java" height="44"></td>
+</tr>
+<tr>
+<td align="center" width="150"><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase" alt="Databases: mongodb, mysql, postgres, firebase" height="44"></td>
+</tr>
+<tr>
+<td align="center" width="150"><b>Apps and games</b></td>
+<td><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,unity" alt="Apps and games: flutter, dart, androidstudio, unity" height="44"></td>
+</tr>
+<tr>
+<td align="center" width="150"><b>Core and tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=c,cpp,git,github,vscode" alt="Core and tools: c, cpp, git, github, vscode" height="44"></td>
+</tr>
+</table>
+
+<img src="divider.svg" alt="" width="100%">
+
+<h2 align="center">📊 My GitHub</h2>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nilabh2121&theme=tokyonight" alt="My contributions over the last year" width="92%">
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Nilabh2121&layout=compact&langs_count=6&bg_color=05070d&title_color=23bce7&text_color=dbe6ff&icon_color=a078ff&border_color=508bff&border_radius=14" alt="Languages I use most" height="190">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nilabh2121&theme=tokyonight" alt="My repositories by language" height="190">
+
+</div>
+
+<img src="divider.svg" alt="" width="100%">
+
+<p align="center"><b>Thanks for stopping by! Say hello at <a href="mailto:nilabhkumar2121@gmail.com">nilabhkumar2121@gmail.com</a> 💙💛</b></p>
 
 
 
