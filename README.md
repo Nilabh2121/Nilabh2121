@@ -123,6 +123,3 @@
 <img src="divider.svg" alt="" width="100%">
 
 <p align="center"><b>Thanks for stopping by! Say hello at <a href="mailto:nilabhkumar2121@gmail.com">nilabhkumar2121@gmail.com</a> 💙💛</b></p>
-
-
-
