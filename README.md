@@ -26,11 +26,11 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/title-github-light.svg"><img src="assets/title-github-dark.svg" alt="GitHub activity" width="100%"></picture>
 
-<img src="https://streak-stats.demolab.com?user=Nilabh2121&background=111829&border=33405E&stroke=33405E&ring=1478FF&fire=F7AC27&currStreakNum=F4F7FF&sideNums=2CCDF8&currStreakLabel=2CCDF8&sideLabels=DBE3F4&dates=A9B4CA&border_radius=10&timezone=Asia%2FKolkata" alt="My commit streak" height="170" vspace="8"> &nbsp;&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Nilabh2121&layout=compact&langs_count=6&card_width=320&bg_color=111829&title_color=2ccdf8&text_color=dbe3f4&border_color=33405e&border_radius=10" alt="Languages I use most" height="170" vspace="8">
+<img src="https://streak-stats.demolab.com?user=Nilabh2121&background=181417&border=4B3D45&stroke=4B3D45&ring=FF7A45&fire=FFD166&currStreakNum=FFF8F0&sideNums=FFD166&currStreakLabel=FFD166&sideLabels=F1E8E2&dates=C4B8B4&border_radius=10&timezone=Asia%2FKolkata" alt="My commit streak" height="170" vspace="8"> &nbsp;&nbsp;&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Nilabh2121&layout=compact&langs_count=6&card_width=320&bg_color=181417&title_color=ffd166&text_color=f1e8e2&border_color=4b3d45&border_radius=10" alt="Languages I use most" height="170" vspace="8">
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=nilabh2121&label=Profile%20views&color=1478ff&style=flat-square" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=nilabh2121&label=Profile%20views&color=ff7a45&style=flat-square" alt="Profile views">
 
 </div>
